@@ -1,20 +1,32 @@
+//Atharva Pasalkar
+//Computer Engineering
+//CE2 B
 #include <stdio.h>
 
-int main() {
-    int age;
-    printf("Enter your age: \n");
-    scanf("%d", &age);
 
-    if (age > 0 && age < 18) {
+int main() {
+    int vehicle;
+    int age;
+    printf("Enter your vehicle type (1 for bike,2 for car.3 for commercial vehicle): \n");
+    scanf("%d", &vehicle);
+printf("Enter your age = \n");
+scanf("%d", &age);
+    if (age > 0 && age < 16) {
         printf("You are not eligible for any license application.\n");
-    } else if (age >= 18 && age < 19) {
-        printf("You are eligible for applying for a learner's license.\n");
-    } else if (age >= 19) {
-        printf("You are eligible to apply for a driving license.\n");
-    } else {
-        printf("Invalid Input.\n");
+    } else if (age >= 16 && age<18 ) {
+        printf("You are eligible for applying for a driving license for a two wheeler but not eligible to apply for light motor vehicle (car) or commercial vehicle.\n");
+    } else if (age >= 18 && age<20) {
+        printf("You are eligible to apply for a driving license for light motor vehicle and a bike but not a commercial vehicle.\n");
+    } else if (age>20){
+        printf("You are eligible to apply for driving license for two wheeler,light motor vehicle and commercial vehicle as well.\n");
     }
+    else
+    {
+        printf("Invalid Input \n");
+    }
+
 
     return 0;
 }
+
 
